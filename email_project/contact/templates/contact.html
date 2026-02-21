@@ -1,0 +1,8 @@
+<h2>Contact Us</h2>
+<form method='post'>
+{% csrf_token %}
+{{ form.as_p }}
+<button type='submit'>Send Email</button>
+</form>
+success.html:
+<h2>Email Sent Successfully!</h2>
